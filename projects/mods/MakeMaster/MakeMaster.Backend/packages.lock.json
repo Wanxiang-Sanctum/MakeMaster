@@ -30,7 +30,7 @@
         "type": "Direct",
         "requested": "[0.0.79.50-test.2, )",
         "resolved": "0.0.79.50-test.2",
-        "contentHash": "PrkB2bCw4IEPzK/whTHvR/YD+RII9ukgnWWBW3+IfI9lHa78mDG4EToWXaatla0v1OLs/rRMM6uxC4ndWGVksQ=="
+        "contentHash": "kV60iFgfDZ3nFiCszxMwZOyvnO5AFNb1ysanFqGX52Xi7Sm+moyiHmpjw9dtn3r0youOCzWenEeWV/AapJiqbg=="
       },
       "LF2.Taiwu.Redzen": {
         "type": "Direct",
@@ -42,7 +42,7 @@
         "type": "Direct",
         "requested": "[0.0.79.50-test.2, )",
         "resolved": "0.0.79.50-test.2",
-        "contentHash": "kGr5gAzqGKAo7HLwjCh73xS5+OF+xRLz91N+TZPpA/zFAzVpGhjPJ2Ob1BgIXrGqViIoiNo5q8goXtQejayb4Q=="
+        "contentHash": "pKe+4vEsfUGaKhSbmnZwL3xrTQcnXLgUvmGnuOgV4VuLfFXedRcweSR1Nx5p5O/c5e0HiyLI2BSNCM1DtMz5QA=="
       },
       "LF2.Transil": {
         "type": "Direct",
@@ -86,7 +86,7 @@
         "type": "CentralTransitive",
         "requested": "[0.0.79.50-test.2, )",
         "resolved": "0.0.79.50-test.2",
-        "contentHash": "p7jju0A5yAg8ujEicI1q8tbOZr+KbhEK0/Mg6XCPUpu0WHTT72TLKdpitC1tA5R2BTVYMS6HgyzjEwWYBF/tqg=="
+        "contentHash": "2jPRLxz8tHkLcqQSWOsu2tpdJhwkRX9X9k9HV1PAIAX2sH9HhGtMluMpaHdHZIEwXXfwtI/fHNT3abt4PzgrHA=="
       }
     }
   }
