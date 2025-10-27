@@ -18,31 +18,31 @@
         "type": "Direct",
         "requested": "[0.0.79.50-test.2, )",
         "resolved": "0.0.79.50-test.2",
-        "contentHash": "Ga5DGQS7ZXvfn+uF0TiIssw6/4DDSdftmNXab2wmwomb8uuPf0WR5a4f3wq9XFbantnNOUmUUtbntMKZLEP4mQ=="
+        "contentHash": "McqN/wts8XfQ6+KORjAy8I3Z8ndOR7O/3+W/WOaWG24GMUZ3pL6+dRKpNpQqGkTva50+6rXNkACp7nxd1h9eDA=="
       },
       "LF2.Taiwu.BepInEx": {
         "type": "Direct",
         "requested": "[0.0.79.50-test.2, )",
         "resolved": "0.0.79.50-test.2",
-        "contentHash": "4c1KyhzznyunrSV6ngjg2NlgSgNYrTHVeVgWqHjUSgRIyuVFfrX8GKt3hXslnHp1tF/WeK4/cT8VN6r5n1A/3g=="
+        "contentHash": "ZV6SQCAgAgwaghxCcuCHZ3YOhtUCSAkyiwoyJIVch0mFAcF6Yjss+pjXyWqT4+rBdQTGdXyheLOCSl6hijprNA=="
       },
       "LF2.Taiwu.Modding": {
         "type": "Direct",
         "requested": "[0.0.79.50-test.2, )",
         "resolved": "0.0.79.50-test.2",
-        "contentHash": "kV60iFgfDZ3nFiCszxMwZOyvnO5AFNb1ysanFqGX52Xi7Sm+moyiHmpjw9dtn3r0youOCzWenEeWV/AapJiqbg=="
+        "contentHash": "PrkB2bCw4IEPzK/whTHvR/YD+RII9ukgnWWBW3+IfI9lHa78mDG4EToWXaatla0v1OLs/rRMM6uxC4ndWGVksQ=="
       },
       "LF2.Taiwu.Redzen": {
         "type": "Direct",
         "requested": "[0.0.79.50-test.2, )",
         "resolved": "0.0.79.50-test.2",
-        "contentHash": "l7+CsxM4MFUM+pMerAB5WZO/vcnqFX/08Zh7QWKkBlKRLPqfCXRCTq08DGaPo9Sd4xqhitjs97UObVRQBeNDmQ=="
+        "contentHash": "US0ucNe5i0rD9upu8pSU3BQ6yyvOJENfeGbdwoCT0xEifPI6oMVDyaZho7sb2+/42ZI3xyyTyp9DbZNIcf/yfQ=="
       },
       "LF2.Taiwu.Shared": {
         "type": "Direct",
         "requested": "[0.0.79.50-test.2, )",
         "resolved": "0.0.79.50-test.2",
-        "contentHash": "pKe+4vEsfUGaKhSbmnZwL3xrTQcnXLgUvmGnuOgV4VuLfFXedRcweSR1Nx5p5O/c5e0HiyLI2BSNCM1DtMz5QA=="
+        "contentHash": "kGr5gAzqGKAo7HLwjCh73xS5+OF+xRLz91N+TZPpA/zFAzVpGhjPJ2Ob1BgIXrGqViIoiNo5q8goXtQejayb4Q=="
       },
       "LF2.Transil": {
         "type": "Direct",
@@ -86,7 +86,7 @@
         "type": "CentralTransitive",
         "requested": "[0.0.79.50-test.2, )",
         "resolved": "0.0.79.50-test.2",
-        "contentHash": "2jPRLxz8tHkLcqQSWOsu2tpdJhwkRX9X9k9HV1PAIAX2sH9HhGtMluMpaHdHZIEwXXfwtI/fHNT3abt4PzgrHA=="
+        "contentHash": "p7jju0A5yAg8ujEicI1q8tbOZr+KbhEK0/Mg6XCPUpu0WHTT72TLKdpitC1tA5R2BTVYMS6HgyzjEwWYBF/tqg=="
       }
     }
   }
