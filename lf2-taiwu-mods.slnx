@@ -7,4 +7,8 @@
     <Project Path="projects/common/LF2.Game.Helper/LF2.Game.Helper.csproj" />
     <Project Path="projects/common/LF2.Kit/LF2.Kit.csproj" />
   </Folder>
+  <Folder Name="/projects/mods/" />
+  <Folder Name="/projects/mods/MakeMaster/">
+    <Project Path="projects/mods/MakeMaster/MakeMaster.Backend/MakeMaster.Backend.csproj" />
+  </Folder>
 </Solution>
